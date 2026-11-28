@@ -3,7 +3,7 @@
 Hugo site. Pages are in `content/`, templates in `layouts/`, styles and assets
 in `static/`, the logo wall in `data/projects.yaml`.
 
-Build: `scripts/build.sh` (writes `public/`). Preview: `hugo server`.
+Build: `scripts/build.sh` (writes `docs/`, the folder GitHub Pages serves). Preview: `hugo server`.
 As a pre-commit hook: `ln -s ../../scripts/build.sh .git/hooks/pre-commit`.
 No CI.
 
