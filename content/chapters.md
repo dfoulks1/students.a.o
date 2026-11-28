@@ -1,69 +1,44 @@
 ---
 title: "What a chapter does each month"
 eyebrow: "How chapters work"
-description: "Every chapter keeps the same small monthly beat. It mirrors how the foundation runs, so what you practice here is the real thing."
+description: "Elected leaders, small teams, open meetings, short reports. Borrowed from how the foundation runs."
 status: "Proposed charter. Working draft, not yet ratified."
 ---
 
 ## Everyone gets a turn to lead
 
-> Students graduate. Chairs rotate. That isn't churn to be managed. It's how everyone gets the chance to lead.
+> Students graduate, so leadership changes hands. That's the point: everyone gets a chance to lead.
 
-The foundation needs two kinds of leaders. **Managers** run a thing: a project, an event, a plan. **Foundation leaders** hold the long view: they serve the whole community, not one project. A chapter lets you practice both, where the stakes are low enough to fail safely.
+Some people run a thing. Some look after the whole. A chapter lets you try both.
 
-* **Board seats are one-year terms,** elected each fall by every member. A member is someone who has joined the Discord and attended one meeting.
-* **Effort chairs rotate at least once a year.** The outgoing chair writes a handoff.
-* **Roles are written down,** so anyone can step into one. In a small chapter one person may wear several hats. An empty seat never blocks a meeting.
-* **The term runs through summer,** so the sitting board runs the summer events.
+* **Leaders are elected each fall** and serve one year. Anyone who has joined the Discord and come to a meeting can vote.
+* **Team leads rotate** at least once a year and leave a handoff note.
+* **Every role is written down,** so anyone can step in. In a small chapter one person can wear several hats.
 
-New leaders every year isn't a flaw in the design. It is the design.
+## Run your outreach and events as teams
 
-## The monthly beat
+This is how you should manage your student outreach and events.
 
-1. **Hold a public board meeting.** The invite, the agenda and the opening of the meeting all say "Public." Only the board speaks. Everyone else watches, unless the board invites a guest to offer context (an *amicus*, a friend of the board). Meetings may be recorded and transcribed.
-2. **Post the minutes.** The Secretary posts them on the chapter's page. If it wasn't recorded, it didn't happen.
-3. **File the report.** Three to five lines and a link to the minutes. It goes to the chapter's Shepherd.
-4. **Move the efforts forward.** Each effort runs as a chapter PMC (see below). Decisions are made by lazy consensus and recorded in public.
-5. **Keep the room warm.** Discord is the social place. Talk there. Record decisions elsewhere.
+Everything your chapter does gets its own team: outreach, events, workshops. A campus visit is a team. So is a workshop night.
 
-## Run your outreach and events as PMCs
+* One lead, rotating.
+* A short written proposal to start. The board says yes unless someone objects.
+* Decide in the open, and write it down.
 
-This is how you should manage your student outreach and events work.
+It's also how Apache software gets built.
 
-A PMC in a chapter is not a committee that meets about things. It is how you **run an effort**: your campus outreach, your events, your education work. Every effort gets one.
+## Every month
 
-* **A PMC is a committee of the board.** It has no officers, only a chair, and the chair rotates.
-* **Start with a short written proposal.** The board approves a new effort by lazy consensus.
-* **Decide in the open.** Propose, wait, and act if nobody objects. Record what was decided where anyone can read it.
-* **Hand off.** When the chair rotates, the outgoing chair writes down where things stand.
-
-An Issue Triage Night or a Documentation Sprint is an effort. So is a campus visit. The set of efforts is open: start the ones your chapter needs.
-
-This is also how Apache projects run. The first time you chair one, you're practicing the real job.
-
-## If a month goes quiet
-
-The Shepherd sends a friendly Roll Call. It is a check-in, not a penalty. What happens after a longer silence is decided later.
-
-## How it fits the foundation
-
-A chapter is built from the foundation's own parts, under the same names. Learn it here and you can do it there.
-
-| In your chapter | At the ASF | What you practice |
-|---|---|---|
-| Chapter board | The Board of Directors | Leading the whole: officers, agendas, minutes, quorum |
-| Chapter PMC (an effort) | A project's PMC | Managing a project by consensus |
-| Rotating seats and chairs | Members and PMCs renewing their leadership | Everyone gets a turn |
-| Public meetings and minutes | Public Board minutes and mailing lists | Working in the open |
-| Lazy consensus | How Apache projects decide | Proposing, waiting, objecting kindly |
-| Monthly report | PMC reports to the Board | Short, regular, honest status |
-| Shepherd | A Director shepherds each report | Having someone read your work |
-| Roll Call | The Board checking on quiet projects | Being asked, not punished |
+1. **Hold an open meeting.** Anyone can watch. Only the board speaks, unless it invites a guest (an *amicus*). It's recorded, so you can catch up later.
+2. **Post the notes.** If it wasn't written down, it didn't happen.
+3. **Send a short report.** Three to five lines and a link to the notes.
+4. **Move your teams forward.** Propose, wait, go ahead if nobody objects.
+5. **Keep it social.** Talk on Discord. Decide elsewhere.
 
 ## Where it leads
 
-Your chapter is the first rung. The rest of the ladder is the foundation's own: contributor, committer, PMC member, ASF Member. Each step is granted by the project you contribute to, never by a chapter or by this program. Committer on one project is the realistic goal.
+This is a front door, not the only one. A chapter's job is to get you contributing: a mentor, a real program, a first contribution.
 
-## What the foundation doesn't ask
+After that you're a contributor like any other, and the foundation's own path is open. Core team, steering the program and, years on, Member of the foundation, voted in by the existing Members each May.
 
-No dues, no academic credit, no grades. Chapters are extracurricular. The foundation sees only how many monthly reports were missed, not what your chapter talks about.
+No dues, no credit, no grades. Chapters are extracurricular.
