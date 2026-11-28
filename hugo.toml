@@ -1,0 +1,8 @@
+baseURL = "https://students.apache.org/"  # placeholder until Infra assigns the host
+title = "Students at the ASF"
+languageCode = "en"
+relativeURLs = true
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+description = "Build real software with Apache projects. Find a project, find a mentor, make your first contribution."

@@ -1,0 +1,152 @@
+{{ define "main" }}
+<header class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Open source, for students</p>
+    <h1>Build something <em>real</em>.</h1>
+    <p class="lead">Apache projects power data, the web and the cloud. Join one, learn from mentors, and put work on your résumé you can point to.</p>
+    <div class="actions">
+      <a class="btn primary" href="#start">Get started</a>
+      <a class="btn ghost" href="#projects">Browse projects</a>
+    </div>
+  </div>
+  <!-- HERO IMAGE: replace the div with <img src="{{ "assets/images/hero.jpg" | relURL }}" alt="..."> -->
+  <div class="ph r45"><div><b>Hero image</b>4:5 · students collaborating<br>assets/images/hero.jpg</div></div>
+</div></header>
+
+<!-- PROGRAM PROMO: every [bracketed] item is a placeholder. Replace the name token and the "#" links. -->
+<section class="promo" id="program"><div class="wrap">
+  <div class="promo-copy" data-reveal>
+    <p class="eyebrow">Featured program</p>
+    <h2>UNIVERSITY_GROUP_OF_INDETERMINATE_NAME</h2>
+    <p class="promo-lead">[One or two sentences: what the program is and who it is for.]</p>
+    <dl class="facts">
+      <div><dt>Who</dt><dd>[Eligibility]</dd></div>
+      <div><dt>When</dt><dd>[Dates or term]</dd></div>
+      <div><dt>Where</dt><dd>[Campuses or online]</dd></div>
+      <div><dt>Time</dt><dd>[Hours per week]</dd></div>
+    </dl>
+    <div class="actions">
+      <a class="btn amber" href="#" data-discord>Join the Discord for more info</a>
+      <a class="btn ghost-light" href="{{ relURL "chapters/" }}">How chapters work</a>
+    </div>
+  </div>
+  <div class="ph r43" data-reveal><div><b>Program photo</b>4:3 · assets/images/program.jpg</div></div>
+</div></section>
+
+<section class="who" id="who"><div class="wrap">
+  <div class="manifesto">
+    <div class="left">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow">Who we are</p>
+        <h2>A nonprofit run by volunteers, held together by how we treat each other.</h2>
+        <p>Our projects share one way of working. <a href="https://www.apache.org/theapacheway/">Read about the Apache Way</a>.</p>
+      </div>
+      <p class="pull" data-reveal>All computer problems are people problems first. At the other end of the internet are people.</p>
+    </div>
+    <ol class="principles" data-stagger>
+      <li>What everyone builds together belongs to everyone together.</li>
+      <li>We show up as friends and peers, leave our work hats at the door, and earn our standing on the level.</li>
+      <li>We know that good light and good measurements are necessary if we're going to build anything that lasts.</li>
+      <li>We don't bend the shared tools to scratch our own backs.</li>
+      <li>We don't own the tech stack, we are its stewards. We take only snapshots and leave only patches.</li>
+    </ol>
+  </div>
+  <!-- CAMPUS IMAGE: swap for <img src="{{ "assets/images/campus.jpg" | relURL }}" alt="..."> -->
+  <div class="ph r219" style="margin-top:4rem"><div><b>Campus photo</b>21:9 · students and contributors together<br>assets/images/campus.jpg</div></div>
+</div></section>
+
+<section id="paths"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Find your way in</p>
+    <h2>Three reasons students show up.</h2>
+  </div>
+  <div class="cards" data-stagger>
+    <article class="card path"><div class="body"><p class="tag">&gt; build_proof</p><h3>Ship work that counts.</h3><p>Code that runs in production, reviewed by working engineers. Leave with commits, references and a record anyone can verify.</p><a class="more" href="https://community.apache.org/newcomers/">Start your first patch →</a></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; find_your_people</p><h3>Bring yourself. Find your people.</h3><p>Mentors, peers and a published Code of Conduct every project follows. Get help, then help the next person.</p><a class="more" href="https://www.apache.org/foundation/policies/conduct.html">Read the Code of Conduct →</a></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; own_the_commons</p><h3>Software that belongs to everyone.</h3><p>Apache License 2.0: free to use, change and share. Read the license, read how we govern, join the argument.</p><a class="more" href="https://www.apache.org/licenses/LICENSE-2.0">Read the license →</a></div></article>
+  </div>
+</div></section>
+
+<section class="logos" id="projects"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">The corpus</p>
+    <h2>Hundreds of projects. Pick the one you already use.</h2>
+    <p>Every one is built in the open by volunteers, and every one welcomes new contributors.</p>
+  </div>
+  <div class="marquees">
+    {{ $p := site.Data.projects }}
+    {{ range $i, $rows := slice (first 12 $p) (after 12 $p) }}
+    <div class="marquee{{ if $i }} rev{{ end }}"><div class="track">
+      {{ range $rows }}<a class="logo" href="{{ .url }}"><img src="{{ printf "assets/logos/%s.png" .key | relURL }}" alt="Apache {{ .name }}" loading="lazy"></a>{{ end }}
+      {{ range $rows }}<a class="logo" href="{{ .url }}" aria-hidden="true" tabindex="-1"><img src="{{ printf "assets/logos/%s.png" .key | relURL }}" alt="" loading="lazy"></a>{{ end }}
+    </div></div>
+    {{ end }}
+  </div>
+  <p class="note">Each logo goes to the project's own site. Say hello on its mailing list. Don't see yours? <a href="https://projects.apache.org/">Browse every project</a>.</p>
+</div></section>
+
+<section id="start"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Get started</p>
+    <h2>Your first contribution in five steps.</h2>
+  </div>
+  <ol class="steps" data-stagger>
+    <li><h3>Pick a project</h3><p>Choose software you use or want to learn. <a href="https://projects.apache.org/">Browse the directory.</a></p></li>
+    <li><h3>Join the list</h3><p>Read first, then say hello. <a href="https://www.apache.org/foundation/mailinglists.html">Mailing list basics.</a></p></li>
+    <li><h3>Find a first task</h3><p>Search the tracker for "good first issue". Docs and tests count.</p></li>
+    <li><h3>Send a patch</h3><p>Follow the project's contributing guide. Expect review.</p></li>
+    <li><h3>Sign an ICLA</h3><p>Needed for larger, ongoing work. <a href="https://www.apache.org/licenses/contributor-agreements.html">Contributor agreements.</a></p></li>
+  </ol>
+  <p class="note">New to open source? Read the <a href="https://community.apache.org/newcomers/">newcomers guide</a>.</p>
+</div></section>
+
+<section id="programs" class="logos"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Programs</p>
+    <h2>Ways in, with support.</h2>
+  </div>
+  <div class="cards" data-stagger>
+    <article class="card">
+      <div class="ph r169"><div><b>Program photo</b>16:9 · assets/images/gsoc.jpg</div></div>
+      <div class="body"><h3>Google Summer of Code</h3><p>Paid, mentored summer work on an Apache project.</p><a class="more" href="https://community.apache.org/gsoc/">ASF GSoC info →</a></div>
+    </article>
+    <article class="card">
+      <div class="ph r169"><div><b>Program photo</b>16:9 · assets/images/mentoring.jpg</div></div>
+      <div class="body"><h3>Mentoring</h3><p>Learn how mentoring works at the ASF, as a mentee or a mentor.</p><a class="more" href="https://community.apache.org/mentoring/">Mentoring →</a></div>
+    </article>
+    <article class="card">
+      <div class="ph r169"><div><b>Event photo</b>16:9 · assets/images/conference.jpg</div></div>
+      <div class="body"><h3>Community Over Code</h3><p>The ASF conference. Meet contributors in person.</p><a class="more" href="https://communityovercode.org/">Event details →</a></div>
+    </article>
+  </div>
+</div></section>
+
+<section id="stories" class="stories"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Stories</p>
+    <h2>From first patch to committer.</h2>
+    <p>Placeholder quotes. Replace with real students and get their permission first.</p>
+  </div>
+  <div class="story-grid" data-stagger>
+    <figure class="story" style="margin:0"><div class="ph r43"><div><b>Student photo</b>4:3 · assets/images/story-1.jpg</div></div><blockquote>“Student quote goes here.”</blockquote><cite>Name · University · Project</cite></figure>
+    <figure class="story" style="margin:0"><div class="ph r43"><div><b>Student photo</b>4:3 · assets/images/story-2.jpg</div></div><blockquote>“Student quote goes here.”</blockquote><cite>Name · University · Project</cite></figure>
+    <figure class="story" style="margin:0"><div class="ph r43"><div><b>Student photo</b>4:3 · assets/images/story-3.jpg</div></div><blockquote>“Student quote goes here.”</blockquote><cite>Name · University · Project</cite></figure>
+  </div>
+</div></section>
+
+<!-- MENTORS: placeholder, the mentor ask is not written yet -->
+<section id="mentors"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Mentors</p>
+    <h2>Know an Apache project well? Help a student find theirs.</h2>
+    <p>[Mentor ask goes here: what the role is, how much time, how to sign up.]</p>
+  </div>
+  <div class="actions"><a class="btn primary" href="#">Become a mentor</a></div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>Your name could be in the next release.</h2>
+  <p class="lead">Pick a project and say hello on its mailing list today.</p>
+  <div class="actions"><a class="btn primary" href="#" data-discord>Join the Discord</a><a class="btn ghost" href="https://projects.apache.org/">Find a project</a><a class="btn ghost" href="https://community.apache.org/newcomers/">Read the guide</a></div>
+</div></section>
+{{ end }}
