@@ -1,0 +1,207 @@
+{{ define "main" }}
+<header class="page-head"><div class="wrap">
+  <p class="eyebrow">{{ .Params.eyebrow }}</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Description }}</p>
+  {{ with .Params.status }}<p class="status">{{ . }}</p>{{ end }}
+  <div class="actions"><a class="btn ghost" href="#what">What chapters do</a><a class="btn ghost" href="#how">How chapters run</a><a class="btn ghost" href="#credits">Service credits</a></div>
+</div></header>
+
+<section id="what"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Learn</p>
+    <h2>Learn the basics.</h2>
+    <p>Start here if you're new. Nobody has to know anything yet.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; first_pr</p><h3>First pull request night</h3><p>Everyone adds their own name to a shared club page. Low stakes, real workflow.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; git</p><h3>Git bootcamp</h3><p>Undo mistakes, fix conflicts, read a project's history.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; licenses</p><h3>Licenses, quickly</h3><p>What you may copy, what you must share, and how communities set their own rules.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; read</p><h3>Codebase walkthrough</h3><p>Pick a well-made project and read it together, line by line.</p></div></article>
+  </div>
+</div></section>
+
+<section class="logos"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Fix</p>
+    <h2>Fix something real.</h2>
+    <p>Small groups, one evening, a real change at the end.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; adopt</p><h3>Adopt-a-repo night</h3><p>A small team takes a neglected project: fix an old bug, update the docs, send it upstream.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; triage</p><h3>Bug triage party</h3><p>Go through reported problems, reproduce them, write them up so someone can fix them.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; docs</p><h3>Docs and translation jam</h3><p>For anyone who'd rather write or translate than code.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; package</p><h3>Package it up</h3><p>Help a program reach more people by packaging it for other systems.</p></div></article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Campus</p>
+    <h2>Build for your campus.</h2>
+    <p>Made by students, kept by the next class.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; tools</p><h3>Campus tools</h3><p>Dining queue trackers, map overlays, course helpers. Built in public.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; data</p><h3>Open data</h3><p>Collect and share public data about student life, like transit times or grade spreads.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; clubs</p><h3>Club infrastructure</h3><p>Event sign-in, a chat bot, a website for another student group.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; annoyance</p><h3>Fix your own annoyance</h3><p>Build the small script or extension that makes your own week easier.</p></div></article>
+  </div>
+</div></section>
+
+<section class="logos"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">People</p>
+    <h2>Meet people.</h2>
+    <p>Conversations beat slides.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; fireside</p><h3>Maintainer fireside chat</h3><p>Someone who looks after a big project answers your questions.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; lightning</p><h3>Lightning talks</h3><p>Five minutes each: your favorite hidden-gem tool.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; coffee</p><h3>PR and coffee</h3><p>A regular drop-in. Bring your laptop and review each other's changes.</p></div></article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Play</p>
+    <h2>Just for fun.</h2>
+    <p>Competitions, trivia and a bit of nerd culture.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; golf</p><h3>Git golf</h3><p>Fix a broken repository in the fewest commands.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; speedrun</p><h3>Command line speedrun</h3><p>Race to solve text puzzles with Unix tools.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; jeopardy</p><h3>License jeopardy</h3><p>Trivia on licenses, famous maintainers and open source history.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; postmortem</p><h3>Post-mortem night</h3><p>Pick a famous software failure and work out what went wrong.</p></div></article>
+  </div>
+</div></section>
+
+<section class="logos"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Ahead</p>
+    <h2>Plan ahead.</h2>
+    <p>Events that help with what comes after.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; mentorship</p><h3>Summer mentorship prep</h3><p>Pick an organization early, read what past students sent in, swap drafts for feedback.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; resume</p><h3>Resume and profile clinic</h3><p>Turn merged changes into resume lines and tidy a public profile.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; mock</p><h3>Mock interviews</h3><p>Practice reading unfamiliar code and explaining your choices.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; alumni</p><h3>Alumni panel</h3><p>Students who've been through it share what they'd do again.</p></div></article>
+  </div>
+</div></section>
+
+<section class="stories"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Open to everyone</p>
+    <h2>Non-coders welcome.</h2>
+    <p>Writing, design, translation, community care and license reading are all real contributions. Keep your notes and plans public, too.</p>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Leadership</p>
+    <h2>Everyone gets a turn to lead.</h2>
+    <p>Some people run a thing. Some look after the whole. A chapter lets you try both.</p>
+  </div>
+  <p class="pull" data-reveal style="margin:0 0 2.5rem">Students graduate, so leadership changes hands. That's the point: everyone gets a chance to lead.</p>
+  <div class="cards" data-stagger>
+    <article class="card path"><div class="body"><h3>Elected each fall.</h3><p>Leaders serve one year. Anyone who has joined the Discord and come to a meeting can vote.</p></div></article>
+    <article class="card path"><div class="body"><h3>Team leads rotate.</h3><p>At least once a year, with a handoff note for whoever's next.</p></div></article>
+    <article class="card path"><div class="body"><h3>Every role is written down.</h3><p>So anyone can step in. In a small chapter one person can wear several hats.</p></div></article>
+  </div>
+</div></section>
+
+<section class="logos"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Teams</p>
+    <h2>Run your outreach and events as teams.</h2>
+    <p>This is how you should manage your student outreach and events. A campus visit is a team. So is a workshop night.</p>
+  </div>
+  <div class="cards" data-stagger>
+    <article class="card path"><div class="body"><h3>One lead, rotating.</h3><p>Each team has one person in charge, and the job moves around.</p></div></article>
+    <article class="card path"><div class="body"><h3>A short written proposal.</h3><p>Write down what you want to do. The board says yes unless someone objects.</p></div></article>
+    <article class="card path"><div class="body"><h3>Decide in the open.</h3><p>Talk it through where everyone can see, and write it down.</p></div></article>
+  </div>
+  <p class="note">It's also how Apache software gets built.</p>
+</div></section>
+
+<section id="monthly"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">The rhythm</p>
+    <h2>Every month.</h2>
+  </div>
+  <ol class="steps" data-stagger>
+    <li><h3>Hold an open meeting</h3><p>Anyone can watch. Only the board speaks, unless it invites a guest (an <em>amicus</em>). It's recorded, so you can catch up later.</p></li>
+    <li><h3>Post the notes</h3><p>If it wasn't written down, it didn't happen.</p></li>
+    <li><h3>Send a short report</h3><p>Three to five lines and a link to the notes.</p></li>
+    <li><h3>Move your teams forward</h3><p>Propose, wait, go ahead if nobody objects.</p></li>
+    <li><h3>Keep it social</h3><p>Talk on Discord. Decide elsewhere.</p></li>
+  </ol>
+</div></section>
+
+<section id="credits" class="logos"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">What counts</p>
+    <h2>Real work, reviewed and accepted.</h2>
+    <p>No clocking in and no timesheets. Your work is the record. Hours count once a maintainer has reviewed your change and accepted it.</p>
+  </div>
+  <div class="cards" data-stagger>
+    <article class="card path"><div class="body"><p class="tag">&gt; accepted</p><h3>Accepted work.</h3><p>It's in the project's public history, so anyone can check it.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; any_kind</p><h3>Code or not.</h3><p>Writing, testing, sorting bug reports, accessibility checks and helping newcomers all count the same.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; meetings</p><h3>Running the chapter.</h3><p>Taking part in chapter meetings and decisions earns hours too.</p></div></article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">How many hours</p>
+    <h2>Sized by the work.</h2>
+    <p>Each task has a size. The hours are what it usually takes to research it, do it, and get it through review.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(12rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; 1 hour</p><h3>Small.</h3><p>A fix to a guide, a typo or a broken link.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; 2 hours</p><h3>Beginner task.</h3><p>A first task, a small bug fix, or five problem reports sorted and reproduced.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; 4 hours</p><h3>Standard.</h3><p>A bug fix, a new feature or a rewritten tutorial.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; 8+ hours</p><h3>Large.</h3><p>A big feature, an accessibility audit or a cleanup across many files. Agreed per milestone.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; 1 hour</p><h3>Chapter meeting.</h3><p>A meeting or decision session, noted in the chapter's public record.</p></div></article>
+  </div>
+</div></section>
+
+<section class="stories"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Where it counts</p>
+    <h2>Scholarships, courses and more.</h2>
+    <p>Use your hours for a service-learning course, a scholarship that asks for service, an honors program, or a service group on your campus.</p>
+    <p>Your school decides what it accepts. Ask before you count on it.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">How to log it</p>
+    <h2>Three steps.</h2>
+  </div>
+  <ol class="steps" data-stagger>
+    <li><h3>Claim a task</h3><p>Comment on an open task marked for beginners or for help, and ask if you can take it.</p></li>
+    <li><h3>Use your school email</h3><p>Set it in your commits, so your work is tied to the address your school knows.</p></li>
+    <li><h3>Ask for your record</h3><p>[How a student asks for a record of their hours, and who signs it. To be decided.]</p></li>
+  </ol>
+</div></section>
+
+<section class="stories"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">Where it leads</p>
+    <h2>A front door, not the only one.</h2>
+    <p>A chapter's job is to get you contributing: a mentor, a real program, a first contribution.</p>
+    <p>After that you're a contributor like any other, and the foundation's own path is open. Core team, steering the program and, years on, Member of the foundation, voted in by the existing Members each May.</p>
+    <p>No dues, no grades. Chapters are extracurricular, though your work can count as <a href="#credits">service hours</a>.</p>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>Start a chapter on your campus.</h2>
+  <p class="lead">Tell us in the Discord. We'll help you get going, find you a mentor and welcome you in.</p>
+  <div class="actions"><a class="btn primary" href="#" data-discord>Join the Discord</a><a class="btn ghost" href="{{ relURL "/" }}">Back to the start</a></div>
+</div></section>
+{{ end }}

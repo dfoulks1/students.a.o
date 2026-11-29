@@ -94,6 +94,7 @@ section{padding:5rem 0}
 .stories{background:var(--ink);color:var(--ink-fg)}
 .stories .eyebrow{color:var(--amber)}
 .stories .sec-head p{color:#b9b8d8}
+.stories a{color:var(--amber)}
 .story-grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
 .story .ph{background:#1f1d52;border-color:#3b3979;color:#9c9bc4}
 .story .ph b{color:#dfe3ee}
@@ -116,6 +117,12 @@ footer p{margin:0;max-width:38rem}
 .track{display:flex;gap:1rem;width:max-content;animation:scroll 60s linear infinite}
 .marquee.rev .track{animation-direction:reverse;animation-duration:70s}
 .marquees:hover .track,.marquees:focus-within .track{animation-play-state:paused}
+/* with JS the rows are real scrollers: drift on their own, but wheel, swipe and drag all work (see motion.js) */
+.js .marquee{overflow-x:auto;scrollbar-width:none;padding:.6rem 0;margin:-.6rem 0;cursor:grab;overscroll-behavior-x:contain}
+.js .marquee::-webkit-scrollbar{display:none}
+.js .marquee.drag{cursor:grabbing;user-select:none}
+.js .track{animation:none}
+.logo img{-webkit-user-drag:none}
 @keyframes scroll{to{transform:translateX(calc(-50% - .5rem))}}
 .logo{flex:none;width:11rem;height:7rem;display:grid;place-items:center;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:transform .2s,box-shadow .2s}
 .logo:hover,.logo:focus-visible{transform:translateY(-4px) scale(1.04);box-shadow:var(--shadow)}
@@ -137,7 +144,7 @@ footer p{margin:0;max-width:38rem}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .js [data-reveal],.js [data-stagger]>*{opacity:1;transform:none}
   .marquees{-webkit-mask:none;mask:none}
-  .marquee{overflow:visible}
+  .marquee{overflow:visible!important}
   .track{flex-wrap:wrap;width:auto;justify-content:center}
   .track .logo[aria-hidden]{display:none}
   html{scroll-behavior:auto}

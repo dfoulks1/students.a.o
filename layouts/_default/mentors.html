@@ -1,0 +1,49 @@
+{{ define "main" }}
+<header class="page-head"><div class="wrap">
+  <p class="eyebrow">{{ .Params.eyebrow }}</p>
+  <h1>{{ .Title }}</h1>
+  <p class="lead">{{ .Description }}</p>
+  {{ with .Params.status }}<p class="status">{{ . }}</p>{{ end }}
+</div></header>
+
+<section><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">What we're asking</p>
+    <h2>Know a piece of Apache software well? Help a student chapter find its way in.</h2>
+    <p>Students come to us with energy and no idea where to start. You show them where the door is.</p>
+  </div>
+  <div class="cards" data-stagger style="grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))">
+    <article class="card path"><div class="body"><p class="tag">&gt; point</p><h3>Point the way.</h3><p>Find tasks that suit beginners, in the software you know.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; answer</p><h3>Answer in the open.</h3><p>Questions and answers where the next student can find them.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; review</p><h3>Review first changes.</h3><p>Say what's good and what to fix.</p></div></article>
+    <article class="card path"><div class="body"><p class="tag">&gt; introduce</p><h3>Make introductions.</h3><p>Connect them with the people who look after the software.</p></div></article>
+  </div>
+  <p class="note">You don't run the chapter. The students do that. You help them find their footing.</p>
+</div></section>
+
+<section class="stories"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">How much time</p>
+    <h2>[Hours per month. To be decided.]</h2>
+    <p>You choose your pace. Students pick software by what interests them, so you'll hear from the ones who care about yours.</p>
+  </div>
+</div></section>
+
+<section class="logos"><div class="wrap">
+  <div class="sec-head" data-reveal>
+    <p class="eyebrow">What you get</p>
+    <h2>New contributors, and maybe the next people to look after your software.</h2>
+  </div>
+  <div class="cards" data-stagger>
+    <article class="card path"><div class="body"><h3>Students who stay.</h3><p>Some turn into contributors, and sometimes into the people who look after the software next.</p></div></article>
+    <article class="card path"><div class="body"><h3>Practice mentoring.</h3><p>A group that wants it, and a chance to get good at it.</p></div></article>
+    <article class="card path"><div class="body"><h3>[Anything else we can honestly offer.]</h3><p>To be decided.</p></div></article>
+  </div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+  <h2>Ready to help?</h2>
+  <p class="lead">[Sign-up steps. To be decided.] For now, say hello in the Discord.</p>
+  <div class="actions"><a class="btn primary" href="#" data-discord>Join the Discord</a><a class="btn ghost" href="{{ relURL "chapters/" }}">How chapters work</a></div>
+</div></section>
+{{ end }}
